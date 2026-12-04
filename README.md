@@ -14,4 +14,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/vimalraj-21/LeetCode-Solutions/tree/main/0002-add-two-numbers/) | Medium |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0035-search-insert-position](https://github.com/vimalraj-21/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0035-search-insert-position](https://github.com/vimalraj-21/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
 <!---LeetCode Topics End-->
