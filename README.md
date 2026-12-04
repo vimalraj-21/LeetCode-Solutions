@@ -1,1 +1,1 @@
-# LeetCode-Solutions
+# Data Structure LC
