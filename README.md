@@ -21,6 +21,7 @@
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/vimalraj-21/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/vimalraj-21/LeetCode-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/vimalraj-21/LeetCode-Solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -38,4 +39,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/vimalraj-21/LeetCode-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/vimalraj-21/LeetCode-Solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 <!---LeetCode Topics End-->
